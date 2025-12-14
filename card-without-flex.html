@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Card Without Flex</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+        .main{
+            margin: 20px;
+            width: 330px;
+            height: 500px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+            border-radius: 10px;
+        }
+        .image{
+            padding:5px;
+        }
+        img{
+            border-radius: 10px;
+            object-fit: cover;
+        }
+        .container span{
+            border-radius: 20px;
+            
+            padding: 5px 15px;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+        }
+        .container{
+            margin-top: 10px;
+            padding-left: 10px;
+        }
+        .text p{
+            color: gray;
+            width: 300px;
+            margin-top: 11px;
+            line-height: 1.5;
+
+        }
+        .text{
+            margin-top: 8px;
+            padding: 10px;
+        }
+        .btn
+        {
+            text-align: center;
+            margin-top: 1px;
+        }
+        .btn button{
+            border: none;
+            padding: 13px 25px;
+            border-radius: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 600;
+            color: rgb(6, 49, 177);
+            background-color: rgba(82, 170, 242, 0.445);
+
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="main"> 
+        <div class="image">
+            <img src="./boat-image.avif"  width="320px" height="250px">
+        </div>
+        <div class="container">
+            <span class="">Nature</span>
+            <span class="">Lake</span>
+        </div>
+        <div class="text">
+            <h1>Lago di Braies</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae eius ea quasi illum obcaecati libero.</p>
+        </div>
+        <div class="btn">
+            <button>Read More</button>
+        </div>
+    </div>
+    
+
+</body>
+</html>
